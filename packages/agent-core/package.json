@@ -15,7 +15,7 @@
     "@astella/shared": "file:../shared"
   },
   "devDependencies": {
-    "tsx": "^4.20.5",
+    "tsx": "^4.23.16",
     "typescript": "^5.9.3",
     "@types/node": "^24.0.0"
   },
